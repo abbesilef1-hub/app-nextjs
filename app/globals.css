@@ -1,4 +1,7 @@
 @import "tailwindcss";
+/* @import url('https://fonts.googleapis.com/css2?family=Irish+Grover&display=swap'); */
+/* @import url('https://fonts.googleapis.com/css2?family=Almendra:ital,wght@0,400;0,700;1,400;1,700&display=swap'); */
+
 
 :root {
   --background: #ffffff;
@@ -23,4 +26,317 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* navbar */
+
+/* Navbar.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+
+/* Navbar */
+.navbar {
+  width: 100%;
+  height: 60px;
+  background-color: #AAB99A;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+
+/* Logo */
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  color: #ffffff;
+  background-color: #2f3a2f;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+/* Navigation */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #2f3a2f;
+  font-size: 18px;
+  font-weight: 700;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #ffffff;
+}
+
+/* Right section */
+.right-section {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Search */
+.search-container {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 30px;
+  border: 1px solid #8fa17f;
+  height: 40px;
+  padding: 0 5px;
+  transition: all 0.3s ease;
+}
+
+/* focus */
+.search-container:focus-within {
+  border-color: #2f3a2f;
+  box-shadow: 0 0 10px rgba(47, 58, 47, 0.2);
+}
+
+/* input */
+.search-input {
+  border: none;
+  outline: none;
+  font-size: 14px;
+  color: #2f3a2f;
+  background: transparent;
+  flex: 1;
+  padding: 0 10px;
+}
+
+/* button */
+.search-btn {
+  border: none;
+  background-color: #2f3a2f;
+  color: white;
+  cursor: pointer;
+  height: 32px;
+  width: 32px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.3s;
+}
+
+.search-btn:hover {
+  background-color: #1f271f;
+  transform: scale(1.05);
+}
+
+/* Login */
+.login-btn {
+  padding: 10px 22px;
+  border: none;
+  border-radius: 30px;
+  background-color: #2f3a2f;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #1f271f;
+  transform: scale(1.05);
+}
+
+
+/* footer */
+.footer {
+  width: 100%;
+  background-color: #AAB99A;
+  padding: 40px 20px;
+  margin-top: auto;
+  height: 250px;
+}
+
+/* Container */
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Logo */
+.footer-logo {
+  font-size: 24px;
+  font-weight: bold;
+  /* color: #2f3a2f; */
+  color: #2f3a2f;
+}
+
+/* Links */
+.footer-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  cursor: pointer;
+  color: #2f3a2f;
+  transition: 0.3s;
+}
+
+.footer-links li:hover {
+  color: #ffffff;
+}
+
+.footer-line {
+  width: 80%;
+  height: 1px;
+  background-color: #2f3a2f;
+  opacity: 0.3;
+  margin: 30px 0;
+}
+
+/* Copyright */
+.footer-text {
+  font-size: 14px;
+  color: #2f3a2f;
+  text-align: center;
+  opacity: 0.9;
+  /* margin-top: 25px; */
+  margin-bottom: 10px;
+}
+
+
+/* about et service page */
+.page {
+  height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: bold;
+  color: #2f3a2f;
+  background-color: #F0F0D7;
+  text-align: center;
+  /* font-family: "Irish Grover", system-ui; */
+  font-family: "Almendra", serif;
+}
+
+
+/* page home */
+
+.home-bg {
+  width: 98%;
+  height: 85vh;
+  position: relative;
+  overflow: hidden;
+}
+
+.bg-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.welcome-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 60px;
+  font-weight: 700;
+  color: #2f3a2f;
+  text-align: center;
+  z-index: 2;
+  text-shadow: 0 6px 20px rgba(0,0,0,0.6);
+  /* 🔥 box shadow */
+  padding: 20px 30px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.25);
+}
+
+
+/* contact page */
+
+.contact-page {
+  height: 85vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #F0F0D7;
+}
+
+/* title */
+.contact-title {
+  font-size: 40px;
+  font-weight: bold;
+  color: #2f3a2f;
+  margin-bottom: 20px;
+}
+
+/* form */
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 350px;
+}
+
+/* inputs */
+.contact-input,
+.contact-textarea {
+  padding: 12px 15px;
+  border: 1px solid #8fa17f;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+.contact-textarea {
+  height: 120px;
+  resize: none;
+}
+
+/* button */
+.contact-btn {
+  padding: 12px;
+  background-color: #2f3a2f;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.contact-btn:hover {
+  background-color: #1f271f;
+  transform: scale(1.05);
 }
